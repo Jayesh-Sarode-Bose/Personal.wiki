@@ -1,8 +1,3 @@
-June 4, 2018
-Demystifying Microcontroller GPIO Settings
-Phillip Johnston
-Updated: 24 April 2019
-
 Anyone who writes software for microcontrollers will have to configure and manage general purpose input/output (GPIO) pins. On their surface, GPIO configuration seems simple: pins are input or output, and they can be high or low.
 
 However, inevitably you will come across a fancy processor with a plethora of configuration options, or an electrical engineer will request pin settings which you don't understand ("make this line Hi-Z").
@@ -118,9 +113,21 @@ High-drive pins enable your microcontroller to directly drive IO that requires h
 
 Further Reading
 Three-state Logic
+https://en.wikipedia.org/wiki/Three-state_logic
+
 Open Collector
+https://en.wikipedia.org/wiki/Open_collector
+
 Push-pull Output
+https://en.wikipedia.org/wiki/Push%E2%80%93pull_output
+
 What is an open drain?
-Understanding Microcontroller Pin Input Output Modes
-Push-pull/open drain; pull-up/pull-down
+https://www.microcontrollertips.com/what-is-an-open-drain-faq/
+
+Understanding Microcontroller Pin Input Output Modes https://blog.stratifylabs.co/device/2013-10-21-Understanding-Microcontroller-Pin-Input-Output-Modes/
+
+Push-pull/open drain; pull-up/pull-down 
+https://electronics.stackexchange.com/questions/28091/push-pull-open-drain-pull-up-pull-down
+
 STM32 Understanding GPIO Settings
+https://electronics.stackexchange.com/questions/156930/stm32-understanding-gpio-settings
