@@ -6,6 +6,16 @@ This guide aims to help you understand different pin configuration options that 
 
 Before we dive into configuration options, it's useful to understand some general descriptions and terms that are associated with GPIO and IO signals.
 
+# What is Digital I/O
+* It is an interface in which each pin may have two states
+1. **Logical 0** (Connected to GND)
+2. **Logical 1** (Connected to Vcc)
+
+* Each pin can be programmed as:
+1. an **Output** - (it generates current and can be used for e.g to lit a LED), acts as current source 
+2. an **Input** - (it receives current and can be used for e.g to read a push-button)
+
+
 # TRI-STATE LOGIC
 Most modern GPIO lines are implemented as a tri-state buffer. This means that the GPIO line can effectively assume three values:
 
